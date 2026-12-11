@@ -1,6 +1,7 @@
 /** Model capabilities and retry drafts translated into revision-fenced, field-only settings edits. */
 import type { ConfigFormSnapshot } from '@deepseek-ai/dsh-client-ui-settings/client'
-import type { ModelCatalogModel, SettingsPathOpView } from '@deepseek-ai/dsh-api-remotes/client'
+import type { SettingsPathOpView } from '@deepseek-ai/dsh-api-remotes/client'
+import type { ModelCatalogModel } from '@deepseek-ai/dsh-api-settings-controller/types'
 import type { PiAiModelProfile } from '@deepseek-ai/dsh-llm-pi-ai'
 
 /** A level supported by the pinned pi-ai adapter. */
@@ -37,8 +38,8 @@ export type ImageField = 'input' | 'inputModalities'
 /** Restore the inherited retry limit or set a finite number of additional attempts. */
 export type RetryDraft = { mode: 'inherit' } | { mode: 'normal'; count: string }
 
-// Normal-mode defaults when retryableCodes is omitted in DSH 0.2.1-alpha.2.
-const DEFAULT_RETRYABLE_CODES = ['EMPTY_RESPONSE', 'RATE_LIMIT', 'SERVER', 'TIMEOUT', 'TRANSPORT'] as const
+// Normal-mode defaults when retryableCodes is omitted in DSH 0.2.3-alpha.4.
+const DEFAULT_RETRYABLE_CODES = ['EMPTY_RESPONSE', 'INVALID_TOOL_ARGUMENTS', 'RATE_LIMIT', 'SERVER', 'TIMEOUT', 'TRANSPORT'] as const
 
 /** Edits retain the exact snapshot from which the first field was changed. */
 export interface OptionsDraft {

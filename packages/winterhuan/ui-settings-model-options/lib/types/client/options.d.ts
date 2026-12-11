@@ -1,6 +1,7 @@
 /** Model capabilities and retry drafts translated into revision-fenced, field-only settings edits. */
 import type { ConfigFormSnapshot } from '@deepseek-ai/dsh-client-ui-settings/client';
-import type { ModelCatalogModel, SettingsPathOpView } from '@deepseek-ai/dsh-api-remotes/client';
+import type { SettingsPathOpView } from '@deepseek-ai/dsh-api-remotes/client';
+import type { ModelCatalogModel } from '@deepseek-ai/dsh-api-settings-controller/types';
 import type { PiAiModelProfile } from '@deepseek-ai/dsh-llm-pi-ai';
 /** A level supported by the pinned pi-ai adapter. */
 export type ThinkingLevel = keyof Exclude<PiAiModelProfile['reasoningEfforts'], false | undefined>;

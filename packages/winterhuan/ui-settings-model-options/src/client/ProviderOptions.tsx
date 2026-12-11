@@ -2,7 +2,7 @@
 import { useEffect, useId, useRef, useState } from 'react'
 import type { InjectFace, PropsLocale, PropsRuntime } from '@deepseek-ai/dsh-client-ui-slots'
 import type { ConfigFormSnapshot } from '@deepseek-ai/dsh-client-ui-settings/client'
-import type { ModelCatalogModel } from '@deepseek-ai/dsh-api-remotes/client'
+import type { ModelCatalogModel } from '@deepseek-ai/dsh-api-settings-controller/types'
 import { STANDARD_REASONING, draftError, imageDraft, modelOptions, optionOperations, reasoningDraft, retryableCodes } from './options.ts'
 import type { ImageDraft, ImageField, OptionsDraft, ReasoningDraft, RetryDraft } from './options.ts'
 import type { ProviderOptionsFace } from './operations.ts'

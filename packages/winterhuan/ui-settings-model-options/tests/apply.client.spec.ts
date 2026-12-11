@@ -21,7 +21,9 @@ async function bench() {
   const mutate = vi.fn(async () => ({ ok: true, value: view(1) }))
   new TestRemote(ctx, {
     settings: { describe, mutate },
-    session: { modelCatalog: vi.fn(async () => ({ ok: true, value: { groups: [], failures: [] } })) },
+    models: { catalog: vi.fn(async () => ({ ok: true, value: {
+      default: { provider: 'llm-pi-ai', model: 'test' }, routableProviders: [], groups: [], failures: [],
+    } })) },
   })
   await ctx.plugin({ inject: [...settingsInject], apply: settingsApply }).await()
   const slots = ctx.get('slots') as SlotRegistry

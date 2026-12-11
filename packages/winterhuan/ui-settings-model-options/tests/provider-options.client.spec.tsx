@@ -56,7 +56,7 @@ describe('provider options', () => {
     expect(b.save).toHaveBeenCalledWith([
       { op: 'set', path: ['providers', 'gateway', 'retryPolicy', 'mode'], value: 'normal' },
       { op: 'set', path: ['providers', 'gateway', 'retryPolicy', 'maxRetries'], value: 3 },
-      { op: 'set', path: ['providers', 'gateway', 'retryPolicy', 'retryableCodes'], value: ['EMPTY_RESPONSE', 'RATE_LIMIT', 'SERVER', 'TIMEOUT', 'TRANSPORT', 'INVALID_REQUEST'] },
+      { op: 'set', path: ['providers', 'gateway', 'retryPolicy', 'retryableCodes'], value: ['EMPTY_RESPONSE', 'INVALID_TOOL_ARGUMENTS', 'RATE_LIMIT', 'SERVER', 'TIMEOUT', 'TRANSPORT', 'INVALID_REQUEST'] },
     ], 7)
   })
 
@@ -85,7 +85,7 @@ describe('provider options', () => {
     fireEvent.click(screen.getByRole('button', { name: b.props.t('save') }))
     await waitFor(() => { expect(b.save).toHaveBeenCalledWith([
       { op: 'set', path: ['providers', 'gateway', 'retryPolicy', 'mode'], value: 'normal' },
-      { op: 'set', path: ['providers', 'gateway', 'retryPolicy', 'retryableCodes'], value: ['EMPTY_RESPONSE', 'RATE_LIMIT', 'SERVER', 'TIMEOUT', 'TRANSPORT', 'AUTH'] },
+      { op: 'set', path: ['providers', 'gateway', 'retryPolicy', 'retryableCodes'], value: ['EMPTY_RESPONSE', 'INVALID_TOOL_ARGUMENTS', 'RATE_LIMIT', 'SERVER', 'TIMEOUT', 'TRANSPORT', 'AUTH'] },
     ], 7) })
   })
 
@@ -98,7 +98,7 @@ describe('provider options', () => {
     fireEvent.click(screen.getByRole('button', { name: b.props.t('save') }))
     await waitFor(() => { expect(b.save).toHaveBeenCalledWith([
       { op: 'set', path: ['providers', 'gateway', 'retryPolicy', 'mode'], value: 'normal' },
-      { op: 'set', path: ['providers', 'gateway', 'retryPolicy', 'retryableCodes'], value: ['EMPTY_RESPONSE', 'RATE_LIMIT', 'SERVER', 'TIMEOUT', 'TRANSPORT', 'PI_AI_ERROR'] },
+      { op: 'set', path: ['providers', 'gateway', 'retryPolicy', 'retryableCodes'], value: ['EMPTY_RESPONSE', 'INVALID_TOOL_ARGUMENTS', 'RATE_LIMIT', 'SERVER', 'TIMEOUT', 'TRANSPORT', 'PI_AI_ERROR'] },
     ], 7) })
   })
 
@@ -123,7 +123,7 @@ describe('provider options', () => {
     await waitFor(() => { expect(b.save).toHaveBeenCalledWith([
       { op: 'set', path: ['providers', 'gateway', 'retryPolicy', 'mode'], value: 'normal' },
       { op: 'set', path: ['providers', 'gateway', 'retryPolicy', 'maxRetries'], value: 0 },
-      { op: 'set', path: ['providers', 'gateway', 'retryPolicy', 'retryableCodes'], value: ['EMPTY_RESPONSE', 'RATE_LIMIT', 'SERVER', 'TIMEOUT', 'TRANSPORT', 'QUOTA'] },
+      { op: 'set', path: ['providers', 'gateway', 'retryPolicy', 'retryableCodes'], value: ['EMPTY_RESPONSE', 'INVALID_TOOL_ARGUMENTS', 'RATE_LIMIT', 'SERVER', 'TIMEOUT', 'TRANSPORT', 'QUOTA'] },
     ], 7) })
   })
 
@@ -155,7 +155,7 @@ describe('provider options', () => {
     expect(b.save.mock.calls[0]?.[0]).toEqual([
       { op: 'set', path: ['providers', 'gateway', 'retryPolicy', 'mode'], value: 'normal' },
       { op: 'set', path: ['providers', 'gateway', 'retryPolicy', 'maxRetries'], value: 0 },
-      { op: 'set', path: ['providers', 'gateway', 'retryPolicy', 'retryableCodes'], value: ['EMPTY_RESPONSE', 'RATE_LIMIT', 'SERVER', 'TIMEOUT', 'TRANSPORT', 'INVALID_REQUEST'] },
+      { op: 'set', path: ['providers', 'gateway', 'retryPolicy', 'retryableCodes'], value: ['EMPTY_RESPONSE', 'INVALID_TOOL_ARGUMENTS', 'RATE_LIMIT', 'SERVER', 'TIMEOUT', 'TRANSPORT', 'INVALID_REQUEST'] },
     ])
   })
 
@@ -168,7 +168,7 @@ describe('provider options', () => {
     await waitFor(() => { expect(b.save).toHaveBeenCalledWith([
       { op: 'set', path: ['providers', 'gateway', 'retryPolicy', 'mode'], value: 'normal' },
       { op: 'unset', path: ['providers', 'gateway', 'retryPolicy', 'maxRetries'] },
-      { op: 'set', path: ['providers', 'gateway', 'retryPolicy', 'retryableCodes'], value: ['EMPTY_RESPONSE', 'RATE_LIMIT', 'SERVER', 'TIMEOUT', 'TRANSPORT', 'INVALID_REQUEST'] },
+      { op: 'set', path: ['providers', 'gateway', 'retryPolicy', 'retryableCodes'], value: ['EMPTY_RESPONSE', 'INVALID_TOOL_ARGUMENTS', 'RATE_LIMIT', 'SERVER', 'TIMEOUT', 'TRANSPORT', 'INVALID_REQUEST'] },
     ], 7) })
   })
 

@@ -7,7 +7,6 @@ import type {} from '@deepseek-ai/dsh-client-ui-layout/client'
 import type {} from '@deepseek-ai/dsh-client-ui-renderer/client'
 import type {} from '@deepseek-ai/dsh-api-remotes/client'
 import type {} from '@deepseek-ai/dsh-api-settings-controller/remote'
-import type {} from '@deepseek-ai/dsh-api-session-controller/remote'
 import { createSnapshotStore } from '@deepseek-ai/dsh-client-store'
 import { ProviderOptions } from './ProviderOptions.tsx'
 import { providerOptionsFace } from './operations.ts'
@@ -27,7 +26,7 @@ declare module '@deepseek-ai/dsh-client-ui-slots' {
 export const NS = 'settings.modelOptions'
 
 /** Host services used by the provider cards and shared save notifications. */
-export const inject = ['slots', 'locale', 'configForms', 'settingsSchema', 'remote', 'remote.settings', 'remote.session']
+export const inject = ['slots', 'locale', 'configForms', 'settingsSchema', 'remote', 'remote.settings', 'remote.models']
 
 /**
  * Register provider-card extensions and a save-outcome overlay through disposable slot effects.

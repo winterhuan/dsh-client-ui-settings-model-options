@@ -26,4 +26,4 @@ pnpm run build
 pnpm test
 ```
 
-upstream 子模块提供客户端测试源码。构建使用发布版 DSH 依赖。插件源码位于 `packages/winterhuan/ui-settings-model-options`。
+upstream 子模块提供客户端测试源码。源码构建使用 DSH `0.2.3-alpha.4` 发布依赖；上方固定的 `v0.1.10` 发布版仍适用于 DSH `0.2.2-rc.5`。插件源码位于 `packages/winterhuan/ui-settings-model-options`。

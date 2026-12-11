@@ -2,7 +2,8 @@
 import type { Context } from '@deepseek-ai/cordis'
 import type { ConfigFormSnapshot } from '@deepseek-ai/dsh-client-ui-settings/client'
 import type { HostObservable } from '@deepseek-ai/dsh-client-ui-slots'
-import type { ModelCatalogModel, SettingsPathOpView } from '@deepseek-ai/dsh-api-remotes/client'
+import type { SettingsPathOpView } from '@deepseek-ai/dsh-api-remotes/client'
+import type { ModelCatalogModel } from '@deepseek-ai/dsh-api-settings-controller/types'
 import type { ReadPath } from './options.ts'
 
 /** The form can retain a refused draft and distinguish a revision conflict. */
@@ -17,8 +18,8 @@ export interface ProviderOptionsFace {
 }
 
 /**
- * Bind a provider-family form to the shared settings mirror and native catalog.
- * @param ctx - plugin context with settings and session remotes injected.
+ * Bind a provider-family form to the shared settings mirror and model catalog.
+ * @param ctx - plugin context with settings and models remotes injected.
  * @param ns - owning settings namespace.
  * @param report - report a settled write from the application-wide toast host.
  * @returns actions that preserve drafts on refusal and fold accepted writes into every settings surface.
@@ -53,7 +54,7 @@ export function providerOptionsFace(ctx: Context, ns: string, report: (outcome: 
     },
     loadModels: async provider => {
       try {
-        const response = await ctx.remote.session.modelCatalog()
+        const response = await ctx.remote.models.catalog()
         if (!response.ok) return { ok: false, message: response.error.message }
         const failure = response.value.failures.find(item => item.id === provider)
         if (failure !== undefined) return { ok: false, message: failure.message }
