@@ -1,7 +1,7 @@
 {
   "name": "@winterhuan/dsh-client-ui-settings-model-options",
   "description": "Model thinking, image input, and provider retry settings in the DSH Models page",
-  "version": "0.1.10",
+  "version": "0.1.11",
   "publishConfig": {
     "access": "public"
   },
@@ -45,26 +45,26 @@
   },
   "license": "MIT",
   "peerDependencies": {
-    "@deepseek-ai/cordis": "~4.2.0-alpha.3"
+    "@deepseek-ai/cordis": "~4.2.0"
   },
   "devDependencies": {
-    "@deepseek-ai/cordis": "~4.2.0-alpha.3",
-    "@deepseek-ai/dsh-api-remotes": "0.2.3-alpha.4",
-    "@deepseek-ai/dsh-api-settings-controller": "0.2.3-alpha.4",
-    "@deepseek-ai/dsh-client-locale": "0.2.3-alpha.4",
-    "@deepseek-ai/dsh-client-store": "0.2.3-alpha.4",
-    "@deepseek-ai/dsh-client-test-runtime": "0.2.3-alpha.4",
-    "@deepseek-ai/dsh-client-ui-primitives": "0.2.3-alpha.4",
-    "@deepseek-ai/dsh-client-ui-renderer": "0.2.3-alpha.4",
-    "@deepseek-ai/dsh-client-ui-settings": "0.2.3-alpha.4",
-    "@deepseek-ai/dsh-client-ui-slots": "0.2.3-alpha.4",
-    "@deepseek-ai/dsh-file-reference": "0.2.3-alpha.4",
+    "@deepseek-ai/cordis": "~4.2.0",
+    "@deepseek-ai/dsh-api-remotes": "0.3.0-rc.1",
+    "@deepseek-ai/dsh-api-settings-controller": "0.3.0-rc.1",
+    "@deepseek-ai/dsh-client-locale": "0.3.0-rc.1",
+    "@deepseek-ai/dsh-client-store": "0.3.0-rc.1",
+    "@deepseek-ai/dsh-client-test-runtime": "0.3.0-rc.1",
+    "@deepseek-ai/dsh-client-ui-primitives": "0.3.0-rc.1",
+    "@deepseek-ai/dsh-client-ui-renderer": "0.3.0-rc.1",
+    "@deepseek-ai/dsh-client-ui-settings": "0.3.0-rc.1",
+    "@deepseek-ai/dsh-client-ui-slots": "0.3.0-rc.1",
+    "@deepseek-ai/dsh-file-reference": "0.3.0-rc.1",
     "@types/react": "~18.3.1",
     "react": "^18.2.0",
-    "@deepseek-ai/dsh-client-ui-settings-models": "0.2.3-alpha.4",
-    "@deepseek-ai/dsh-client-ui-layout": "0.2.3-alpha.4",
-    "@deepseek-ai/dsh-llm-pi-ai": "0.2.3-alpha.4",
-    "@deepseek-ai/dsh-llm": "0.2.3-alpha.4"
+    "@deepseek-ai/dsh-client-ui-settings-models": "0.3.0-rc.1",
+    "@deepseek-ai/dsh-client-ui-layout": "0.3.0-rc.1",
+    "@deepseek-ai/dsh-llm-pi-ai": "0.3.0-rc.1",
+    "@deepseek-ai/dsh-llm": "0.3.0-rc.1"
   },
   "files": [
     "lib/index.js",
@@ -74,7 +74,7 @@
   ],
   "engines": {
     "node": "^22.19.0 || >=24.0.0",
-    "dsh": "0.2.3-alpha.4"
+    "dsh": "0.3.0-rc.1"
   },
   "homepage": "https://github.com/winterhuan/dsh-client-ui-settings-model-options#readme"
 }
