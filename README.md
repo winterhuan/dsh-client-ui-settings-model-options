@@ -26,4 +26,4 @@ pnpm run build
 pnpm test
 ```
 
-The upstream submodule supplies client test sources. Source builds use the published DSH `0.3.0-rc.1` dependencies; the pinned `v0.1.10` release above remains for DSH `0.2.2-rc.5`. The plugin source is in `packages/winterhuan/ui-settings-model-options`.
+The upstream submodule supplies client test sources. Source builds use the published DSH `0.3.0-rc.2` dependencies; the pinned `v0.1.10` release above remains for DSH `0.2.2-rc.5`. The plugin source is in `packages/winterhuan/ui-settings-model-options`.

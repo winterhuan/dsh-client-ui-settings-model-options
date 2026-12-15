@@ -3,5 +3,5 @@
 # After editing either side, bring the other along and re-record with:
 #   pnpm run verify-translation-pairing --write README.md
 /winterhuan-dsh-client-ui-settings-model-options:
-  en: e9eb6ede08fbe31d
-  zh: 6070e77e201ae111
+  en: a1c93a9c7fc68844
+  zh: fcc73a56eef8b659
