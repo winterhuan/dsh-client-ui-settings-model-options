@@ -96,7 +96,7 @@ Tests cover field edits, image batches, runtime capability reporting, retry-defa
 <a id="further-exploration"></a>
 ## Further Exploration
 
-- [Repository build and browser verification](https://github.com/winterhuan/dsh-creative/blob/upstream-conventions/HANDOFF.md)
+- [Repository build and browser verification](https://github.com/winterhuan/dsh-creative/blob/develop/docs/developer/workspace.md)
 - [pi-ai adapter configuration](https://github.com/deepseek-ai/deepseek-harness/blob/dsh-v0.3.0-rc.2/packages/llm/llm-pi-ai/README.md)
 - [Models page extension slots](https://github.com/deepseek-ai/deepseek-harness/blob/dsh-v0.3.0-rc.2/packages/client/ui-settings-models/src/client/slot-contract.ts)
 

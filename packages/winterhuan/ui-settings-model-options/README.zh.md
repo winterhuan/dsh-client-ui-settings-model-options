@@ -96,7 +96,7 @@ pi-ai 提供方写入模型条目的 `input` 或模型目录覆盖项的 `input`
 <a id="further-exploration"></a>
 ## 进一步探索
 
-- [仓库构建与浏览器验证](https://github.com/winterhuan/dsh-creative/blob/upstream-conventions/HANDOFF.md)
+- [仓库构建与浏览器验证](https://github.com/winterhuan/dsh-creative/blob/develop/docs/developer/workspace.zh.md)
 - [pi-ai 适配器配置](https://github.com/deepseek-ai/deepseek-harness/blob/dsh-v0.3.0-rc.2/packages/llm/llm-pi-ai/README.md)
 - [模型页扩展插槽](https://github.com/deepseek-ai/deepseek-harness/blob/dsh-v0.3.0-rc.2/packages/client/ui-settings-models/src/client/slot-contract.ts)
 
